@@ -1,0 +1,278 @@
+{
+  "families": [
+    {
+      "family_id": "P21-F01",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F02",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F03",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F04",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F05",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F06",
+      "colors": [
+        "ink",
+        "rust"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F07",
+      "colors": [
+        "clay"
+      ],
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F08",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F09",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F10",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F11",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F12",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F13",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F14",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F15",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F16",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F17",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F18",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    },
+    {
+      "family_id": "P21-F19",
+      "colors": [
+        "ink",
+        "sage"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": [
+        "matte",
+        "gloss"
+      ]
+    },
+    {
+      "family_id": "P21-F20",
+      "colors": [
+        "clay",
+        "cobalt"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "finishes": []
+    }
+  ]
+}

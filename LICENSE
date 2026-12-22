@@ -1,9 +1,12 @@
 Copyright (c) 2026 Luke Thompson and Ntara. All rights reserved.
 
-This repository and all of its contents—including the PXM-Bench methods
-preprint PDF, Markdown and LaTeX manuscript sources, task appendix sources,
-bibliography, and checksum manifests—are made publicly available solely for
-viewing, reading, scholarly or technical peer review, and citation.
+This repository and all of its contents—including the PXM-Bench v1.0 whitepaper
+PDF, Markdown and LaTeX manuscript sources, task appendix sources, vector PDF
+figures, bibliography, deterministic grading specification, scrubbed public_dev
+candidate task split (PXM-001 through PXM-030 briefs, governance indices, SOPs,
+schemas, and input payloads), and checksum manifests—are made publicly available
+solely for viewing, reading, inspection, verification, scholarly or technical
+peer review, and citation.
 
 No license, whether express, implied, or by estoppel, is granted to copy,
 reproduce, redistribute, republish, mirror, modify, adapt, translate, create

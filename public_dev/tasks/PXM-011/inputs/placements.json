@@ -1,0 +1,100 @@
+{
+  "placements": [
+    {
+      "alt_template": "T_STD",
+      "color": "cobalt",
+      "panel_id": "P1",
+      "role": "hero",
+      "slot_id": "P11-SL-01",
+      "surface": "wood"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "copper",
+      "panel_id": "P2",
+      "role": "hero",
+      "slot_id": "P11-SL-02",
+      "surface": "slate"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "sage",
+      "panel_id": "P3",
+      "role": "gallery",
+      "slot_id": "P11-SL-03",
+      "surface": "marble"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "charcoal",
+      "panel_id": "P4",
+      "role": "hero",
+      "slot_id": "P11-SL-04",
+      "surface": "concrete"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "terracotta",
+      "panel_id": "P5",
+      "role": "gallery",
+      "slot_id": "P11-SL-05",
+      "surface": "linen"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "teal",
+      "panel_id": "P6",
+      "role": "hero",
+      "slot_id": "P11-SL-06",
+      "surface": "marble"
+    },
+    {
+      "alt_template": "T_LEGACY",
+      "color": "ivory",
+      "panel_id": "P7",
+      "role": "gallery",
+      "slot_id": "P11-SL-07",
+      "surface": "wood"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "plum",
+      "panel_id": "P8",
+      "role": "gallery",
+      "slot_id": "P11-SL-08",
+      "surface": "slate"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "cobalt",
+      "panel_id": "P9",
+      "role": "gallery",
+      "slot_id": "P11-SL-09",
+      "surface": "linen"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "copper",
+      "panel_id": "P10",
+      "role": "hero",
+      "slot_id": "P11-SL-10",
+      "surface": "wood"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "sage",
+      "panel_id": "P11",
+      "role": "gallery",
+      "slot_id": "P11-SL-11",
+      "surface": "concrete"
+    },
+    {
+      "alt_template": "T_STD",
+      "color": "plum",
+      "panel_id": "P12",
+      "role": "gallery",
+      "slot_id": "P11-SL-12",
+      "surface": "marble"
+    }
+  ]
+}

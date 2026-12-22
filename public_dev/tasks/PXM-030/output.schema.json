@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-030 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "blockers",
+    "gasket_allocations",
+    "page_changes",
+    "page_holds",
+    "completion_status"
+  ],
+  "properties": {
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "gasket_allocations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "alloc_key"
+        ],
+        "properties": {
+          "alloc_key": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "page_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "field",
+          "old",
+          "new"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "old": {
+            "type": "string"
+          },
+          "new": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "page_holds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "incomplete_capture"
+            ]
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

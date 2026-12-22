@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "decisions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "disposition": {
+            "enum": [
+              "approve",
+              "reject",
+              "withdrawn",
+              "restored_t3",
+              "replaced_t3"
+            ]
+          },
+          "reason": {
+            "enum": [
+              "alcohol_banned_us",
+              "auto_swap_mst19",
+              "countersigned_restoration",
+              "crop_not_authorized",
+              "master_withdrawal",
+              "ok",
+              "regional_suspension"
+            ]
+          },
+          "slot_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "disposition",
+          "reason",
+          "slot_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "completion_status",
+    "decisions"
+  ],
+  "title": "PXM-012 Output",
+  "type": "object"
+}

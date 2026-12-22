@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "lots": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "gtin14": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "lot_code": {
+            "type": "string"
+          },
+          "net_g": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "released",
+              "gtin_mismatch",
+              "unreadable",
+              "gross_tare_inconsistent",
+              "weight_mismatch",
+              "quarantined_scale_drift"
+            ]
+          }
+        },
+        "required": [
+          "gtin14",
+          "lot_code",
+          "net_g",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "lots",
+    "completion_status"
+  ],
+  "title": "PXM-013 Output",
+  "type": "object"
+}

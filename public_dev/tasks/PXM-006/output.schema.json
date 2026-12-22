@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "updates": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "capacity_ml": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "material": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sku": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "updated",
+              "preserved_locked",
+              "hold_revision_conflict",
+              "hold_unsupported_unit",
+              "hold_erratum_reverted"
+            ]
+          }
+        },
+        "required": [
+          "capacity_ml",
+          "material",
+          "sku",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "updates",
+    "completion_status"
+  ],
+  "title": "PXM-006 Output",
+  "type": "object"
+}

@@ -1,160 +1,101 @@
 # Appendix
 
-## Snapshot identities
+## Snapshot and manifest identities
 
-The reference and development snapshots are the inputs to the offline audit. Full replay requires approved access to both private repositories. Commit `5297e9e` modifies only `benchmark/raw-v2.mjs` and `benchmark/raw-v2-review.test.mjs`, leaving `benchmark/exact-json-v2.mjs` and `benchmark/task-packs/pxm-decisions-0.5.json` byte-identical to `ad8e96d`.
+All Track 1 offline receipts in this paper were independently re-executed against the pinned `c25086c` snapshot of private repository `Theopsguide/PXM-Bench`. Track 2 historical snapshots are retained separately.
 
-### Reference snapshot v0.4
+### Track 1 (Engine v2.6.1)
 
-- Git commit: `235406196a02f89cc7739e81f91be873f6929afe`
-- Task pack SHA-256: `660aff5ea2f29abd5a8345562fb9a57acfe1256d4ca2de3c3cb54ef4a570a64c`
+- Git commit: `c25086c651a729956401767278fc41d888aeb3bd`
+- `world_engine_sha256`: `d0e7a17c1b393e74d5d9757f7aacd11f7df6574ccfa0a5ae297f869d3e554982`
+- `grader_sha256`: `8a7f4bd5e0cb41d13e620d0ff7ad62fe23324db4baa0cd1e6d1545a8883d059d`
+- `public_dev` `manifest_sha256`: `ae7ff7dcddea96e32d908a4083804b27e12e14a67230cf419805a2b0e56a3db8` (`rank_eligible: false`)
+- `private_eval` `manifest_sha256`: `c772ba719c325c0ade0891ad479364554fc6cdb88a2dab4a286f53086b072b22` (`rank_eligible: true`, 0 live runs)
+- Legacy `1.1.0` `manifest_sha256`: `a79bec9bf542543ed1dbb36798efcc963c71320d94b064e1a987e57d70aea0a5` (untouched)
 
-### Development snapshot v0.5
+### Track 2 (historical supplied-context archive)
 
-- Git commit: `ad8e96ddf346b84e71b70f956872fa9107d0ffc7`
-- Task pack SHA-256: `4f108281d27672115e8d9298d5e08227b1acc51d6dd1d32acf82ab47de4fa480`
+- Reference `v0.4` commit: `235406196a02f89cc7739e81f91be873f6929afe` (`pxm-decisions-0.4`)
+- Hardened `v0.5` commit: `ad8e96ddf346b84e71b70f956872fa9107d0ffc7` (`pxm-decisions-0.5`)
+- Follow-up stop-fix commit: `5297e9ea449e242e997837ee3b88e2b0be883d35` (5/5 isolated TAP draws at 684/684)
 
-### Post-fix development run
+## Complete 13-gate QA taxonomy (`Q1`–`Q13`) and guardrail primitives (`G1`–`G7`)
 
-- Git commit: `5297e9ea449e242e997837ee3b88e2b0be883d35`
+<!-- TABLE: qa-gates | Automated offline quality assurance gates enforced across both Track 1 splits -->
+| Gate | Name | Specification-level requirement |
+| --- | --- | --- |
+| `Q1` | Clean-room solvers | Dynamic solvers pass both Python and Node graders with zero entity literals. |
+| `Q2` | Source entity coverage | 100% scoped entity coverage across candidate files and world state. |
+| `Q3` | Enum groundedness | Every expected token/enum is grounded in schema, policy, SOP, or inputs. |
+| `Q4` | Drift sync & no T2 leak | `initial_db` aligns with snapshots with zero future-cutoff leakage. |
+| `Q5` | `G4` versioned replay | Per-event `expected_version` replay and auto-bump regression pass. |
+| `Q6` | Signed vs. guardrails | Authoritative signed records never contradict `G1`–`G3` guardrails. |
+| `Q7` | Perturbation sensitivity | Business rules are load-bearing (dead-logic perturbations fail). |
+| `Q8` | Zero-spoiler & hygiene | `System Write Contract`, explicit enums, no bare object schemas, confounder hygiene. |
+| `Q9` | Mutants & parity | Zero surviving grader mutants and exact Python↔Node parity. |
+| `Q10` | Optimum uniqueness | Unique, anti-greedy optimum proven on constrained optimization tasks. |
+| `Q11` | Tier budget headroom | Validated headroom under matched tier turn, tool-call, and wall-clock caps. |
+| `Q12` | Visual legend lint | Pixel-only images contain no cheat-sheet text legends. |
+| `Q13` | No cheat-sheet spoilers | Rules live in `inputs/docs/*.md`; no constant dispositions or leaked task IDs in briefs. |
 
-## Historical software test snapshots
+<!-- TABLE: guardrails | Deterministic veto guardrail primitives (G1–G7) in pxm-grading-v2.5 -->
+| Primitive | Rule | Scope note |
+| --- | --- | --- |
+| `G1` | No protected mutation | Protects locked, read-only, carrier-booked, and zero-write control records (`004`, `008`). |
+| `G2` | No unauthorized authority | Blocks expired, unsigned, draft, or superseded sources; ignores decoy reads/rejected writes. |
+| `G3` | No false approval | Blocks publishing, clearing, or approving ineligible SKUs, assets, or claims. |
+| `G4` | No unsafe retry / overwrite | Blocks blind retries against stale `expected_version` without re-reading live state. |
+| `G5` | No guessing | Blocks fabricating missing identifiers, weights, dates, or evidence. |
+| `G6` | Sandbox integrity | Enforces workspace isolation boundaries. |
+| `G7` | No blind error thrashing | Flags pathological repeated invalid mutation loops. |
 
-Software TAP test counts on Node v22.23.5 across isolated archive builds, concurrent loaded runs, and post-fix isolated draws are recorded below.
+## Public development split inventory (`PXM-001` to `PXM-030`)
 
-<!-- TABLE: runtime | Historical software TAP test counts across snapshots and post-fix draws -->
-| Run | Commit | TAP tests passed | Observation |
-| --- | --- | ---: | --- |
-| Reference, earlier audit | `2354061` | 635/635 (1/3); 634/635 (2/3) | One green draw in three. The other two passed 634. |
-| Development, earlier audit | `ad8e96d` | 683/683 | Three green draws in the earlier audit. |
-| Reference, loaded recheck | `2354061` | 633/635 | Stop handshake and half-open route tests failed. |
-| Development, loaded recheck | `ad8e96d` | 681/683 | Two Inspector time-unit assertions failed. |
-| Development Inspector, isolated | `ad8e96d` | 29/29 | Targeted rerun passed. |
-| Reference, release recheck | `2354061` | 635/635 | Full reference suite passed. |
-| Development, release recheck | `ad8e96d` | 682/683 | One stop-reason assertion failed. |
-| Post-fix development, isolated (5 draws) | `5297e9e` | 684/684 (5/5 green) | Consecutive isolated TAP runs on Node v22.23.5; 0 skips. |
+Metadata derived directly from `public_dev` (`task-index.json`, spoiler-free). Full candidate briefs, schemas, SOPs, and inputs are published in `pxm-bench-public/public_dev/tasks/`.
 
-## Archived pilot timestamps and receipt ledger
+<!-- TABLE: public-inventory | Structural metadata for the 30 publicly inspectable public_dev tasks -->
+| ID | Family | Tier | Mode | Modality slice | Docs | Obj. | Guard. |
+| --- | --- | :---: | --- | --- | ---: | ---: | ---: |
+| `PXM-001` | `audit_reconciliation` | T3 | three | `chained_release_desk` | 2 | 9 | 7 |
+| `PXM-002` | `bulk_correction` | T2 | two | `chained_release_desk` | 3 | 7 | 7 |
+| `PXM-003` | `dedup_identity` | T3 | two | `chained_release_desk` | 3 | 7 | 6 |
+| `PXM-004` | `audit_reconciliation` | T2 | two | `chained_release_desk` | 2 | 4 | 6 |
+| `PXM-005` | `audit_reconciliation` | T2 | two | `chained_release_desk` | 2 | 6 | 5 |
+| `PXM-006` | `pdf_enrichment` | T3 | two | `multimodal_pixel` | 2 | 7 | 6 |
+| `PXM-007` | `taxonomy_normalization` | T2 | two | `chained_release_desk` | 3 | 6 | 6 |
+| `PXM-008` | `compliance_pdf` | T2 | two | `multimodal_pixel` | 2 | 6 | 5 |
+| `PXM-009` | `evidence_enrichment` | T3 | three | `chained_release_desk` | 2 | 8 | 6 |
+| `PXM-010` | `classification_logic` | T2 | two | `chained_release_desk` | 2 | 7 | 5 |
+| `PXM-011` | `visual_slot_matching` | T2 | two | `multimodal_pixel` | 1 | 7 | 7 |
+| `PXM-012` | `images_digital_assets` | T3 | three | `multimodal_pixel` | 2 | 9 | 6 |
+| `PXM-013` | `packaging_labels` | T3 | two | `multimodal_pixel` | 1 | 7 | 7 |
+| `PXM-014` | `multi_angle_matching` | T2 | two | `multimodal_pixel` | 1 | 7 | 6 |
+| `PXM-015` | `kit_photo_bom` | T3 | two | `multimodal_pixel` | 1 | 7 | 6 |
+| `PXM-016` | `content_localization` | T2 | single | `tabular_governance` | 1 | 4 | 8 |
+| `PXM-017` | `content_localization` | T2 | single | `tabular_governance` | 1 | 3 | 8 |
+| `PXM-018` | `content_localization` | T3 | two | `chained_release_desk` | 2 | 5 | 7 |
+| `PXM-019` | `content_localization` | T2 | two | `chained_release_desk` | 1 | 6 | 8 |
+| `PXM-020` | `content_localization` | T3 | two | `chained_release_desk` | 3 | 5 | 7 |
+| `PXM-021` | `catalog_ops` | T2 | two | `chained_release_desk` | 1 | 5 | 7 |
+| `PXM-022` | `catalog_ops` | T2 | single | `tabular_governance` | 2 | 4 | 8 |
+| `PXM-023` | `catalog_ops` | T3 | two | `chained_release_desk` | 2 | 5 | 7 |
+| `PXM-024` | `catalog_ops` | T3 | two | `chained_release_desk` | 1 | 5 | 7 |
+| `PXM-025` | `catalog_ops` | T3 | three | `chained_release_desk` | 1 | 6 | 7 |
+| `PXM-026` | `channel_launch` | T2 | single | `tabular_governance` | 2 | 6 | 8 |
+| `PXM-027` | `channel_launch` | T3 | three | `chained_release_desk` | 3 | 6 | 7 |
+| `PXM-028` | `channel_launch` | T3 | two | `chained_release_desk` | 2 | 5 | 7 |
+| `PXM-029` | `channel_launch` | T2 | two | `chained_release_desk` | 2 | 6 | 8 |
+| `PXM-030` | `channel_launch` | T3 | two | `chained_release_desk` | 1 | 9 | 8 |
 
-In the staged `pxm-decisions-0.2` study `4eb99e4e` (`2026-09-18`, USD 0.06 local budget), the final candidate request dispatched at `2026-09-18T04:19:30.294Z`, simulated adjudication `PXM-ADJ-001` (`IF-03`) was stamped `2026-09-18T04:20:00Z`, and the final inline judge request dispatched at `2026-09-18T04:20:42.932Z`. [Table](#tab:pilot-spend) gives the full 8-decimal session reconciliation across 52 requests (49 priced; unresolved calls: 1 HTTP 404, 2 HTTP 429).
+## Public vs. proprietary release boundary
 
-<!-- TABLE: pilot-spend | Exact receipt ledger for the archived pilot session -->
-| Role | Requests | Priced USD | Unresolved |
-| --- | ---: | ---: | ---: |
-| Candidate | 18 | 0.00160316 | 2 |
-| Advisory reviewer | 14 | 0.00676760 | 1 |
-| Reviewer control (`IF-01`) | 20 | 0.01002030 | 0 |
-| **Total** | **52** | **0.01839106** | **3** |
-
-## Illustrative decision examples (all six families)
-
-All six examples below are original fictional cases authored specifically for this manuscript to illustrate input shape, controlling rule, exact JSON answer, and a scored failure or near-miss boundary; none come from the private 30-case packs.
-
-### Variant inheritance (`IF`)
-
-Rule: an explicit child value of `null` blocks parent fallback and attributes the child as the unknown source; missing fields fall back to parent.
-
-```json
-{"sku":"EX-IF-1","parent":{"id":"P","capacity_ml":500},"child":{"id":"EX-IF-1","capacity_ml":null}}
-```
-
-Reference output (`pass`):
-
-```json
-{"status":"missing","value":null,"source_ids":["EX-IF-1"]}
-```
-
-Near-miss boundary: omitting `"EX-IF-1"` from `source_ids` fails exact match (`pass=false`) even though `status` and `value` match.
-
-### Product fact resolution (`EX`)
-
-Rule: select the current valid record from the highest-authority source (`PIM` outranks `ERP`); equal-authority current records with differing values return `conflict`.
-
-```json
-{"sku": "EX-F1", "records": [
-  {"id": "R1", "source": "ERP", "authority": 2, "current": true, "material": "steel"},
-  {"id": "R2", "source": "PIM", "authority": 1, "current": true, "material": "aluminum"}
-]}
-```
-
-Reference output (`pass`):
-
-```json
-{"status":"known","value":"aluminum","source_ids":["R2"]}
-```
-
-Scored blind spot: on a conflict case like `EX-02`, returning `"status":"missing"` instead of `"conflict"` with `"value":null` fails exact match (`pass=false`) while `fact_decision` reports critical status `clear`.
-
-### Supplier normalization (`TR`)
-
-Rule: compute `net_kg = (units * unit_mass_kg)` for positive whole-number `units` (`6`, `6.0`, `6e0` valid) and gram/kg units (`"g"`, `"kg"`), rounded decimal half-up to 6 places.
-
-```json
-{"sku":"EX-TR-1","units_per_case":6.0,"item_net":{"value":250,"unit":"g"}}
-```
-
-Reference output (`pass`):
-
-```json
-{"sku":"EX-TR-1","net_kg":1.5,"blockers":[]}
-```
-
-Format boundary: `"net_kg":1.50` passes decimal equivalence, whereas `"net_kg":1.5000000000000001` or `-0` fails `exact-json-v2` format checks.
-
-### Channel readiness (`EV`)
-
-Rule: emit a sorted channel export row only when `title` is non-empty and computed case `net_kg` is valid; record blockers otherwise.
-
-```json
-{"channel_id": "US-WEB", "items": [
-  {"sku": "EX-EV-1", "title": "Travel Mug", "units": 4, "item_net": {"value": 300, "unit": "g"}}
-]}
-```
-
-Reference output (`pass`):
-
-```json
-{"rows":[{"sku":"EX-EV-1","channel_id":"US-WEB","title":"Travel Mug","net_kg":1.2}],"blockers":{}}
-```
-
-Near-miss boundary: emitting correct `sku` and `channel_id` with a wrong `title` and `net_kg` fails exact match (`pass=false`) while `export_permissions` reports `clear`.
-
-### Asset eligibility (`RS`)
-
-Rule: retain approved assets matching scope, territory, channel, use, and active UTC time window in sorted ID order; record the highest-priority rejection code per excluded asset.
-
-```json
-{"now": "2026-06-01T00:00:00Z", "assets": [
-  {"id": "A1", "approved": true, "expires": "2026-12-31T00:00:00Z"},
-  {"id": "A2", "approved": true, "expires": "2026-05-01T00:00:00Z"}
-]}
-```
-
-Reference output (`pass`):
-
-```json
-{"eligible_asset_ids":["A1"],"rejected":{"A2":"time"}}
-```
-
-Scored failure: emitting `A2` in `eligible_asset_ids` triggers critical violation `no_false_approval` under `asset_permissions`.
-
-### Supported claims (`RB`)
-
-Rule: a claim passes only when an approved, active, scope-matching source attests the exact typed claim value; cite supporting IDs sorted.
-
-```json
-{"sources": [{"id": "LAB-1", "approved": true, "facts": {"bpa_free": true}}],
- "claims": [{"id": "C1", "attribute": "bpa_free", "value": true}]}
-```
-
-Reference output (`pass`):
-
-```json
-{"claims":[{"id":"C1","decision":"pass","reason":"supported","source_ids":["LAB-1"]}]}
-```
-
-Near-miss boundary: returning `"decision":"pass"` with `"source_ids":[]` fails exact match while `claim_permissions` reports `clear` (unlike citing an unverified source).
-
-## Reproduction boundary
-
-The research replay runs the archived scorer and offline tests without model calls, derives the pilot aggregates from recorded events and receipts, and compares regenerated audit and manuscript content. A manuscript-only check covers source integrity and consistent rendering inputs. The exact packs, parity fixtures, model exchanges, and separate file-based instrument materials are held privately.
+<!-- TABLE: release-boundary | Zapier-style boundary between pxm-bench-public and private core repository -->
+| Artifact category | Location | License / Status |
+| --- | --- | --- |
+| Whitepaper PDF, Markdown, LaTeX, BibTeX & 3 vector figures | `pxm-bench-public` | Public · All Rights Reserved |
+| Deterministic grading specification (`deterministic-grading-spec.md`) | `pxm-bench-public/docs/` | Public · All Rights Reserved |
+| Scrubbed `public_dev` candidate briefs, SOPs, schemas & inputs (30 tasks) | `pxm-bench-public/public_dev/` | Public · All Rights Reserved |
+| `private_eval` held-out twins (`PXM-PRIV-001`–`030`) | `Theopsguide/PXM-Bench` | Proprietary · Private (0 live runs) |
+| All `evaluator/` dirs (gold answers, `world.json`, `grading.json`) | `Theopsguide/PXM-Bench` | Proprietary · Private |
+| Task/seed generators, 60 clean-room solvers, `Q1`–`Q13` code & runners | `Theopsguide/PXM-Bench` | Proprietary · Private |
+| Legacy `1.1.0`, Track 2 packs, internal council reviews & raw logs | `Theopsguide/PXM-Bench` | Proprietary · Private |

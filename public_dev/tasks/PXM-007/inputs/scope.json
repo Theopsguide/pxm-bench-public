@@ -1,0 +1,10 @@
+{
+  "active_wave": "Q4_REVIEW",
+  "cutoffs": [
+    "2026-10-15T09:30:00Z",
+    "2026-10-15T11:00:00Z"
+  ],
+  "export_rows": 680,
+  "skus": 10,
+  "task_id": "PXM-007"
+}

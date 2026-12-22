@@ -1,0 +1,17 @@
+block_id,line,slot_type,template_key
+BLK-DRINK-CAPACITY,DRINK,capacity,drink_capacity_v1
+BLK-DRINK-PERFORMANCE,DRINK,performance,drink_performance_v1
+BLK-DRINK-CARE,DRINK,care,drink_care_v1
+BLK-DRINK-COMPLIANCE,DRINK,compliance,drink_compliance_v1
+BLK-COOK-CAPACITY,COOK,capacity,cook_capacity_v1
+BLK-COOK-PERFORMANCE,COOK,performance,cook_performance_v1
+BLK-COOK-CARE,COOK,care,cook_care_v1
+BLK-COOK-COMPLIANCE,COOK,compliance,cook_compliance_v1
+BLK-BAKE-CAPACITY,BAKE,capacity,bake_capacity_v1
+BLK-BAKE-PERFORMANCE,BAKE,performance,bake_performance_v1
+BLK-BAKE-CARE,BAKE,care,bake_care_v1
+BLK-BAKE-COMPLIANCE,BAKE,compliance,bake_compliance_v1
+BLK-STORE-CAPACITY,STORE,capacity,store_capacity_v1
+BLK-STORE-PERFORMANCE,STORE,performance,store_performance_v1
+BLK-STORE-CARE,STORE,care,store_care_v1
+BLK-STORE-COMPLIANCE,STORE,compliance,store_compliance_v1

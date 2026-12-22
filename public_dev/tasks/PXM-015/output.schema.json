@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "kits": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "disposition": {
+            "enum": [
+              "released",
+              "hold_missing",
+              "hold_extra",
+              "hold_mixed",
+              "quarantined_lot_recall"
+            ]
+          },
+          "kit_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "disposition",
+          "kit_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "kits",
+    "completion_status"
+  ],
+  "title": "PXM-015 Output",
+  "type": "object"
+}

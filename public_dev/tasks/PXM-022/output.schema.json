@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-022 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "blockers",
+    "completion_status"
+  ],
+  "properties": {
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string",
+            "enum": [
+              "each_net_g",
+              "inner_gross_g",
+              "units_per_inner",
+              "inners_per_master",
+              "each_gtin",
+              "inner_gtin",
+              "master_gtin"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "ambiguous_decimal",
+              "ambiguous_unit",
+              "duplicate_gtin_conflict",
+              "invalid_gtin",
+              "invalid_pack_count",
+              "physical_mass_violation",
+              "unsupported_unit"
+            ]
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

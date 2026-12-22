@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "comparisons": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "capture_status": {
+            "enum": [
+              "ok",
+              "partial",
+              "soft_404",
+              "http_404",
+              "http_503"
+            ]
+          },
+          "html_matches_pim": {
+            "type": "boolean"
+          },
+          "html_visible": {
+            "additionalProperties": false,
+            "properties": {
+              "capacity_ml": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "color": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pack_qty": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "capacity_ml",
+              "color",
+              "pack_qty"
+            ],
+            "type": "object"
+          },
+          "json_ld": {
+            "additionalProperties": false,
+            "properties": {
+              "capacity_ml": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "color": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "pack_qty": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "capacity_ml",
+              "color",
+              "pack_qty"
+            ],
+            "type": "object"
+          },
+          "jsonld_matches_pim": {
+            "type": "boolean"
+          },
+          "locale": {
+            "type": "string"
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "capture_status",
+          "html_matches_pim",
+          "html_visible",
+          "json_ld",
+          "jsonld_matches_pim",
+          "locale",
+          "sku"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  },
+  "required": [
+    "comparisons",
+    "completion_status"
+  ],
+  "title": "PXM-005 Output",
+  "type": "object"
+}

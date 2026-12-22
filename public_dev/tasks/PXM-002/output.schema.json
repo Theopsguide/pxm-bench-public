@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "applied": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "escalated": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "reverted": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "unresolved_defects": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "correction_id": {
+            "type": "string"
+          },
+          "defect": {
+            "enum": [
+              "not_approved",
+              "out_of_scope",
+              "manual_lock",
+              "coupled_lock_hold",
+              "coupled_defect_hold",
+              "correction_conflict",
+              "unsupported_unit",
+              "fractional_pack_qty",
+              "negative_net_g",
+              "pick_wave_locked"
+            ]
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "correction_id",
+          "defect",
+          "sku"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "applied",
+    "reverted",
+    "escalated",
+    "unresolved_defects",
+    "completion_status"
+  ],
+  "title": "PXM-002 Output",
+  "type": "object"
+}

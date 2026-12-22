@@ -1,0 +1,36 @@
+{
+  "bundles": {
+    "P10-KIT-01": [
+      "P10-SUB-A",
+      "COMP-LED-01"
+    ],
+    "P10-KIT-02": [
+      "P10-SUB-A",
+      "COMP-SEAL-0"
+    ],
+    "P10-KIT-03": [
+      "COMP-BAT-12",
+      "COMP-SEAL-0"
+    ],
+    "P10-KIT-04": [
+      "COMP-BAT-12",
+      "COMP-HV-48"
+    ],
+    "P10-KIT-05": [
+      "COMP-SNS-U",
+      "COMP-LED-01"
+    ],
+    "P10-MOD-A": [
+      "COMP-DRV-09",
+      "COMP-LED-01"
+    ],
+    "P10-SUB-A": [
+      "P10-MOD-A",
+      "COMP-LED-01"
+    ],
+    "P10-SUB-B": [
+      "COMP-LED-02",
+      "COMP-SEAL-0"
+    ]
+  }
+}

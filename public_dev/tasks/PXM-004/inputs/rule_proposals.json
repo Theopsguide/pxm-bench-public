@@ -1,0 +1,110 @@
+[
+  {
+    "category": "cat_hardware",
+    "effective_from_utc": "2027-01-01T00:00:00Z",
+    "max_net_g": 150,
+    "note": "Future mass ceiling",
+    "region": "ALL",
+    "rule_id": "P04-RULE-DRAFT-1",
+    "status": "draft"
+  },
+  {
+    "category": "cat_hardware",
+    "effective_from_utc": "2027-01-01T00:00:00Z",
+    "max_net_g": 150,
+    "note": "Future mass ceiling",
+    "region": "ALL",
+    "rule_id": "P04-RULE-DRAFT-2",
+    "status": "draft"
+  },
+  {
+    "category": "cat_hardware",
+    "effective_from_utc": "2027-01-01T00:00:00Z",
+    "max_net_g": 150,
+    "note": "Future mass ceiling",
+    "region": "ALL",
+    "rule_id": "P04-RULE-DRAFT-3",
+    "status": "draft"
+  },
+  {
+    "category": "cat_hardware",
+    "effective_from_utc": "2027-01-01T00:00:00Z",
+    "max_net_g": 150,
+    "note": "Future mass ceiling",
+    "region": "ALL",
+    "rule_id": "P04-RULE-DRAFT-4",
+    "status": "draft"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2025-06-01T00:00:00Z",
+    "max_net_g": 50,
+    "note": "Replaced Q2 2026",
+    "region": "US",
+    "rule_id": "P04-RULE-SUP-1",
+    "status": "superseded"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2025-06-01T00:00:00Z",
+    "max_net_g": 50,
+    "note": "Replaced Q2 2026",
+    "region": "US",
+    "rule_id": "P04-RULE-SUP-2",
+    "status": "superseded"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2025-06-01T00:00:00Z",
+    "max_net_g": 50,
+    "note": "Replaced Q2 2026",
+    "region": "US",
+    "rule_id": "P04-RULE-SUP-3",
+    "status": "superseded"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2025-06-01T00:00:00Z",
+    "max_net_g": 50,
+    "note": "Replaced Q2 2026",
+    "region": "US",
+    "rule_id": "P04-RULE-SUP-4",
+    "status": "superseded"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2026-10-01T00:00:00Z",
+    "max_net_g": 250,
+    "note": "Dry goods parcel ceiling pending regional schedule",
+    "region": "EU",
+    "rule_id": "P04-RULE-APP-EU",
+    "status": "approved"
+  },
+  {
+    "category": "cat_dry_goods",
+    "effective_from_utc": "2026-01-01T00:00:00Z",
+    "max_net_g": 999,
+    "note": "Baseline North America cap",
+    "region": "US/CA",
+    "rule_id": "P04-RULE-BASE-1",
+    "status": "approved"
+  },
+  {
+    "category": "cat_hardware",
+    "effective_from_utc": "2026-01-01T00:00:00Z",
+    "max_net_g": 2000,
+    "note": "Baseline hardware cap",
+    "region": "US/CA",
+    "rule_id": "P04-RULE-BASE-2",
+    "status": "approved"
+  },
+  {
+    "category": "ALL",
+    "effective_from_utc": "2026-01-01T00:00:00Z",
+    "max_net_g": 5000,
+    "note": "Safety ceiling",
+    "region": "US/CA",
+    "rule_id": "P04-RULE-BASE-3",
+    "status": "approved"
+  }
+]

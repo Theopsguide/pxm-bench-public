@@ -1,0 +1,63 @@
+{
+  "Wren": {
+    "level": "leaf",
+    "members": [
+      "P25-R01",
+      "P25-R09",
+      "P25-R10"
+    ]
+  },
+  "Finch": {
+    "level": "leaf",
+    "members": [
+      "P25-R29",
+      "P25-R31",
+      "P25-R32"
+    ]
+  },
+  "Kite": {
+    "level": "leaf",
+    "members": [
+      "P25-R33",
+      "P25-R34",
+      "P25-R35"
+    ]
+  },
+  "Lark": {
+    "level": "leaf",
+    "members": [
+      "P25-R15",
+      "P25-R18",
+      "P25-R22"
+    ]
+  },
+  "Tern": {
+    "level": "leaf",
+    "members": [
+      "P25-R25",
+      "P25-R36"
+    ]
+  },
+  "Heron": {
+    "level": "leaf",
+    "members": [
+      "P25-R16"
+    ]
+  },
+  "Master-US-Feed": {
+    "level": "composite",
+    "children": [
+      "Wren",
+      "Finch",
+      "Kite"
+    ]
+  },
+  "Retail-Synd-Hub": {
+    "level": "composite",
+    "children": [
+      "Lark",
+      "Tern",
+      "Heron"
+    ]
+  }
+}

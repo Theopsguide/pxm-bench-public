@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/dam_taxonomy_and_rights_sop.md` for scope boundaries, live `DAM.assets` drift reconciliation, bilingual phrase/exclusion extraction, hierarchical taxonomy implications and withdrawal cascades, Cutoff-2 co-brand termination lock-clearing, and exact `evidence` attribution.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]` and any unsigned waiver emails. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-023 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "import_order",
+    "blockers",
+    "completion_status"
+  ],
+  "properties": {
+    "import_order": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "blocked_by_deferred_parent",
+              "cyclic_dependency",
+              "deferred_parent",
+              "unknown_material_code"
+            ]
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

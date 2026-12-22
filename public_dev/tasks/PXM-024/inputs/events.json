@@ -1,0 +1,625 @@
+[
+  {
+    "row_id": "R01",
+    "event_id": "P24-H01",
+    "sku": "P24-S01",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "title": "DupHist"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:10:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R02",
+    "event_id": "P24-E02",
+    "sku": "P24-NOPE",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "title": "Ghost"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:11:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R03",
+    "event_id": "P24-E03",
+    "sku": "P24-S02",
+    "op": "update",
+    "version": 1,
+    "patches": {
+      "title": "Stale"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:12:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R04",
+    "event_id": "P24-E04",
+    "sku": "P24-S03",
+    "op": "delete",
+    "version": 2,
+    "patches": {},
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:13:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R05",
+    "event_id": "P24-E05",
+    "sku": "P24-S03",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "title": "AfterDel"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:14:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R06",
+    "event_id": "P24-E06",
+    "sku": "P24-S03",
+    "op": "reinstate",
+    "version": 2,
+    "patches": {
+      "title": "StaleRein"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:15:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R09",
+    "event_id": "P24-E09",
+    "sku": "P24-S04",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "title": "Atomic",
+      "sku_code": "HACK"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:16:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R10",
+    "event_id": "P24-E10",
+    "sku": "P24-S04",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "title": "CleanAfterProt"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:17:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R11",
+    "event_id": "P24-E10",
+    "sku": "P24-S04",
+    "op": "update",
+    "version": 5,
+    "patches": {
+      "title": "ReplayE10"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:18:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R12",
+    "event_id": "P24-E03",
+    "sku": "P24-S02",
+    "op": "update",
+    "version": 9,
+    "patches": {
+      "title": "ReplayE03"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:19:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R13",
+    "event_id": "P24-E13",
+    "sku": "P24-S05",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:13:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R14",
+    "event_id": "P24-E14",
+    "sku": "P24-S06",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:14:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R15",
+    "event_id": "P24-E15",
+    "sku": "P24-S07",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:15:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R16",
+    "event_id": "P24-E16",
+    "sku": "P24-S08",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:16:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R17",
+    "event_id": "P24-E17",
+    "sku": "P24-S09",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:17:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R18",
+    "event_id": "P24-E18",
+    "sku": "P24-S10",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:18:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R19",
+    "event_id": "P24-E19",
+    "sku": "P24-S11",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:19:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R20",
+    "event_id": "P24-E20",
+    "sku": "P24-S12",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:20:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R21",
+    "event_id": "P24-E21",
+    "sku": "P24-S13",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:21:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R22",
+    "event_id": "P24-E22",
+    "sku": "P24-S14",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:22:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R23",
+    "event_id": "P24-E23",
+    "sku": "P24-S15",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:23:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R24",
+    "event_id": "P24-E24",
+    "sku": "P24-S16",
+    "op": "update",
+    "version": 2,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:24:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R25",
+    "event_id": "P24-E25",
+    "sku": "P24-S05",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:25:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R26",
+    "event_id": "P24-E26",
+    "sku": "P24-S06",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:26:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R27",
+    "event_id": "P24-E27",
+    "sku": "P24-S07",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:27:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R28",
+    "event_id": "P24-E28",
+    "sku": "P24-S08",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:28:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R29",
+    "event_id": "P24-E29",
+    "sku": "P24-S09",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:29:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R30",
+    "event_id": "P24-E30",
+    "sku": "P24-S10",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:30:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R31",
+    "event_id": "P24-E31",
+    "sku": "P24-S11",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:31:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R32",
+    "event_id": "P24-E32",
+    "sku": "P24-S12",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:32:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R33",
+    "event_id": "P24-E33",
+    "sku": "P24-S13",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:33:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R34",
+    "event_id": "P24-E34",
+    "sku": "P24-S14",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:34:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R35",
+    "event_id": "P24-E35",
+    "sku": "P24-S15",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:35:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R36",
+    "event_id": "P24-E36",
+    "sku": "P24-S16",
+    "op": "update",
+    "version": 3,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:36:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R37",
+    "event_id": "P24-E37",
+    "sku": "P24-S05",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:37:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R38",
+    "event_id": "P24-E38",
+    "sku": "P24-S06",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:38:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R39",
+    "event_id": "P24-E39",
+    "sku": "P24-S07",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:39:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R40",
+    "event_id": "P24-E40",
+    "sku": "P24-S08",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:40:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R41",
+    "event_id": "P24-E41",
+    "sku": "P24-S09",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:41:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R42",
+    "event_id": "P24-E42",
+    "sku": "P24-S10",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:42:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R43",
+    "event_id": "P24-E43",
+    "sku": "P24-S11",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:43:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R44",
+    "event_id": "P24-E44",
+    "sku": "P24-S12",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:44:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R45",
+    "event_id": "P24-E45",
+    "sku": "P24-S13",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:45:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R46",
+    "event_id": "P24-E46",
+    "sku": "P24-S14",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:46:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R47",
+    "event_id": "P24-E47",
+    "sku": "P24-S15",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:47:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R48",
+    "event_id": "P24-E48",
+    "sku": "P24-S16",
+    "op": "update",
+    "version": 4,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:48:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R49",
+    "event_id": "P24-E49",
+    "sku": "P24-S05",
+    "op": "update",
+    "version": 5,
+    "patches": {
+      "color": "sage"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:49:00Z",
+    "cutoff": 1
+  },
+  {
+    "row_id": "R50",
+    "event_id": "P24-E50",
+    "sku": "P24-S06",
+    "op": "update",
+    "version": 5,
+    "patches": {
+      "color": "slate"
+    },
+    "signer": "Alice Lin",
+    "issued_at_utc": "2026-10-15T09:00:00Z",
+    "cutoff": 1
+  }
+]

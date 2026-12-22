@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-027 Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "total_score",
+    "published_count",
+    "allocations"
+  ],
+  "properties": {
+    "total_score": {
+      "type": "integer"
+    },
+    "published_count": {
+      "type": "integer"
+    },
+    "allocations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "alloc_key",
+          "request_id",
+          "depot"
+        ],
+        "properties": {
+          "alloc_key": {
+            "type": "string"
+          },
+          "request_id": {
+            "type": "string"
+          },
+          "depot": {
+            "type": "string",
+            "enum": [
+              "US-EAST",
+              "EU-CENTRAL"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "leaves": [
+    {
+      "id": "outdoor_pro",
+      "priority_tier": 2,
+      "rules": {
+        "ip_rated": true,
+        "max_watt": 100
+      }
+    },
+    {
+      "id": "indoor_basic",
+      "priority_tier": 2,
+      "rules": {
+        "ip_rated": false
+      }
+    },
+    {
+      "id": "high_watt_warn",
+      "priority_tier": 2,
+      "rules": {
+        "ip_rated": false,
+        "min_watt": 100
+      }
+    }
+  ],
+  "marketplace_quotas": {
+    "leaf_in": 2,
+    "leaf_out": 2,
+    "slots": 3,
+    "watt": 160
+  }
+}

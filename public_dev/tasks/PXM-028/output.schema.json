@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-028 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "selections",
+    "rejected",
+    "campaign_placements",
+    "completion_status"
+  ],
+  "properties": {
+    "selections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sku",
+          "role",
+          "asset_id",
+          "transform",
+          "status"
+        ],
+        "properties": {
+          "sku": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "main",
+              "detail"
+            ]
+          },
+          "asset_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "transform": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "none",
+              "center_crop",
+              null
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "selected",
+              "gap"
+            ]
+          }
+        }
+      }
+    },
+    "rejected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id",
+          "reasons"
+        ],
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "approval",
+                "aspect_ratio",
+                "derivative",
+                "rights",
+                "size",
+                "talent_release_expired"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "campaign_placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "placement_id"
+        ],
+        "properties": {
+          "placement_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+old_sku,new_sku,type,fitment_verified
+P29-ACC-BAT18,P29-ACC-BAT18V2,engineering_supersession,true
+P29-ACC-BAT18V2,P29-ACC-SUPER,commercial_supersession,false
+P29-ACC-DISC1,P29-ACC-DISC1V2,engineering_supersession,true
+P29-ACC-DISC1V2,P29-ACC-DISCCOM,commercial_supersession,false
+P29-DRILL-2,P29-DRILL-20,commercial_supersession,false

@@ -1,0 +1,13 @@
+lot_code,qa_inspect_id,scale_id,paired,expected_gtin14,expected_net_g,master_label_file,inner_label_file
+P13-LOT-01,QA-101,S-04,true,00130000000103,1200,labels/P13-LOT-01-master.png,labels/P13-LOT-01-inner.png
+P13-LOT-02,QA-102,S-04,true,00130000000202,900,labels/P13-LOT-02-master.png,labels/P13-LOT-02-inner.png
+P13-LOT-03,QA-103,S-04,false,00130000000301,600,labels/P13-LOT-03-master.png,
+P13-LOT-04,QA-104,S-19,true,00130000000400,800,labels/P13-LOT-04-master.png,labels/P13-LOT-04-inner.png
+P13-LOT-05,QA-105,S-04,false,00130000000509,500,labels/P13-LOT-05-master.png,
+P13-LOT-06,QA-106,S-04,false,00130000000608,700,labels/P13-LOT-06-master.png,
+P13-LOT-07,QA-107,S-04,true,00130000000707,1000,labels/P13-LOT-07-master.png,labels/P13-LOT-07-inner.png
+P13-LOT-08,QA-108,S-04,true,00130000000806,600,labels/P13-LOT-08-master.png,labels/P13-LOT-08-inner.png
+P13-LOT-09,QA-109,S-04,false,00130000000905,450,labels/P13-LOT-09-master.png,
+P13-LOT-10,QA-110,S-04,false,00130000001001,550,labels/P13-LOT-10-master.png,
+P13-LOT-11,QA-111,S-04,true,00130000001100,454,labels/P13-LOT-11-master.png,labels/P13-LOT-11-inner.png
+P13-LOT-12,QA-112,S-04,false,00130000001209,750,labels/P13-LOT-12-master.png,

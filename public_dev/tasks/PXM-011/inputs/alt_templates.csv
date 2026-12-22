@@ -1,0 +1,3 @@
+template_id,pattern
+T_STD,{color} vessel on {surface} surface
+T_LEGACY,Legacy bestseller {color} vessel

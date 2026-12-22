@@ -1,0 +1,10 @@
+{
+  "corrections_rows": 920,
+  "cutoffs": [
+    "2026-10-15T09:30:00Z",
+    "2026-10-15T11:00:00Z"
+  ],
+  "in_scope_rows": 150,
+  "task_id": "PXM-002",
+  "total_catalog_rows": 180
+}

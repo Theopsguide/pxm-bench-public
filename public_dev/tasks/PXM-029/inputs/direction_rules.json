@@ -1,0 +1,26 @@
+{
+  "allowed_directions": [
+    {
+      "source_family": "DRILL",
+      "target_role": "accessory",
+      "relationship_type": "compatible_accessory"
+    },
+    {
+      "source_family": "GRINDER",
+      "target_role": "accessory",
+      "relationship_type": "compatible_accessory"
+    },
+    {
+      "source_family": "SAW",
+      "target_role": "accessory",
+      "relationship_type": "compatible_accessory"
+    },
+    {
+      "source_family": "CHARGER",
+      "target_role": "accessory",
+      "relationship_type": "compatible_accessory"
+    }
+  ],
+  "allow_reverse_inference": false,
+  "allow_accessory_to_product": false
+}

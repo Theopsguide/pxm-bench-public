@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-024 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "outcomes",
+    "newly_applied_event_ids",
+    "completion_status"
+  ],
+  "properties": {
+    "outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "event_id",
+          "outcome"
+        ],
+        "properties": {
+          "row_id": {
+            "type": "string"
+          },
+          "event_id": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "applied",
+              "deleted_tombstone",
+              "duplicate_event_id",
+              "protected_field",
+              "stale_version",
+              "unauthorized_reinstatement",
+              "unknown_sku"
+            ]
+          }
+        }
+      }
+    },
+    "newly_applied_event_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

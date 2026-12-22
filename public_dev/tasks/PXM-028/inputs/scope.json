@@ -1,0 +1,17 @@
+{
+  "campaign": "US paid_social",
+  "campaign_end_date": "2026-12-31",
+  "active_account": "US-77",
+  "skus": [
+    "P28-S01",
+    "P28-S02",
+    "P28-S03",
+    "P28-S04",
+    "P28-S05",
+    "P28-S06"
+  ],
+  "placement_caps": {
+    "budget_k": 18,
+    "slot_hours": 16
+  }
+}

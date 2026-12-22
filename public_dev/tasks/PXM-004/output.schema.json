@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "batch_ready": {
+      "type": "boolean"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "findings": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "issue": {
+            "type": "string"
+          },
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "sku",
+          "issue"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "pending_renewal_skus": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "t1_clear_count": {
+      "maximum": 120,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "verified_exception_ids": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "batch_ready",
+    "completion_status",
+    "findings",
+    "pending_renewal_skus",
+    "t1_clear_count",
+    "verified_exception_ids"
+  ],
+  "title": "PXM-004 Output",
+  "type": "object"
+}

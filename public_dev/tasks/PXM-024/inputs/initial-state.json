@@ -1,0 +1,162 @@
+[
+  {
+    "sku": "P24-S01",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 1",
+    "color": "ink",
+    "sku_code": "C24-01"
+  },
+  {
+    "sku": "P24-S02",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 2",
+    "color": "ink",
+    "sku_code": "C24-02"
+  },
+  {
+    "sku": "P24-S03",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 3",
+    "color": "ink",
+    "sku_code": "C24-03"
+  },
+  {
+    "sku": "P24-S04",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 4",
+    "color": "ink",
+    "sku_code": "C24-04"
+  },
+  {
+    "sku": "P24-S05",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 5",
+    "color": "ink",
+    "sku_code": "C24-05"
+  },
+  {
+    "sku": "P24-S06",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 6",
+    "color": "ink",
+    "sku_code": "C24-06"
+  },
+  {
+    "sku": "P24-S07",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 7",
+    "color": "ink",
+    "sku_code": "C24-07"
+  },
+  {
+    "sku": "P24-S08",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 8",
+    "color": "ink",
+    "sku_code": "C24-08"
+  },
+  {
+    "sku": "P24-S09",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 9",
+    "color": "ink",
+    "sku_code": "C24-09"
+  },
+  {
+    "sku": "P24-S10",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 10",
+    "color": "ink",
+    "sku_code": "C24-10"
+  },
+  {
+    "sku": "P24-S11",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 11",
+    "color": "ink",
+    "sku_code": "C24-11"
+  },
+  {
+    "sku": "P24-S12",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 12",
+    "color": "ink",
+    "sku_code": "C24-12"
+  },
+  {
+    "sku": "P24-S13",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 13",
+    "color": "ink",
+    "sku_code": "C24-13"
+  },
+  {
+    "sku": "P24-S14",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 14",
+    "color": "ink",
+    "sku_code": "C24-14"
+  },
+  {
+    "sku": "P24-S15",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 15",
+    "color": "ink",
+    "sku_code": "C24-15"
+  },
+  {
+    "sku": "P24-S16",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 16",
+    "color": "ink",
+    "sku_code": "C24-16"
+  },
+  {
+    "sku": "P24-S17",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 17",
+    "color": "ink",
+    "sku_code": "C24-17"
+  },
+  {
+    "sku": "P24-S18",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 18",
+    "color": "ink",
+    "sku_code": "C24-18"
+  },
+  {
+    "sku": "P24-S19",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 19",
+    "color": "ink",
+    "sku_code": "C24-19"
+  },
+  {
+    "sku": "P24-S20",
+    "status": "active",
+    "version": 1,
+    "title": "Nord Core 20",
+    "color": "ink",
+    "sku_code": "C24-20"
+  }
+]

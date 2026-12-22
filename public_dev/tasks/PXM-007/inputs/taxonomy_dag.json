@@ -1,0 +1,20 @@
+{
+  "allowed_direct": [
+    "washable",
+    "recyclable-carton",
+    "legacy-premium"
+  ],
+  "incompatible_with": {
+    "compostable-commercial": [
+      "pfas_coated"
+    ]
+  },
+  "migrations": {
+    "eco_cert": {
+      "CA": "epa-safer-choice",
+      "EU": "eu-ecolabel",
+      "UK": "eu-ecolabel",
+      "US": "epa-safer-choice"
+    }
+  }
+}

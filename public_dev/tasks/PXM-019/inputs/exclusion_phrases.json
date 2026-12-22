@@ -1,0 +1,36 @@
+{
+  "exclusions": [
+    {
+      "phrase": "not dishwasher safe",
+      "blocks_tag": "dishwasher-safe"
+    },
+    {
+      "phrase": "ne va pas au lave-vaisselle",
+      "blocks_tag": "dishwasher-safe"
+    },
+    {
+      "phrase": "hand wash only",
+      "blocks_tag": "dishwasher-safe"
+    },
+    {
+      "phrase": "not oven safe",
+      "blocks_tag": "oven-safe"
+    },
+    {
+      "phrase": "not bpa free",
+      "blocks_tag": "bpa-free"
+    },
+    {
+      "phrase": "do not microwave",
+      "blocks_tag": "microwave-safe"
+    },
+    {
+      "phrase": "not microwave safe",
+      "blocks_tag": "microwave-safe"
+    },
+    {
+      "phrase": "not leak proof",
+      "blocks_tag": "leak-proof"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+claim_id,sku,slot,proposed_value,bit
+CLM-001-CAP,P16-001,capacity,350 ml,0
+CLM-001-CARE,P16-001,care,dishwasher-safe,1
+CLM-001-PERF,P16-001,performance,24h,2
+CLM-001-COMP,P16-001,compliance,pending-cert,4
+CLM-002-CAP,P16-002,capacity,500 ml,0
+CLM-002-CARE,P16-002,care,dishwasher-safe,1
+CLM-002-PERF,P16-002,performance,12h,2
+CLM-002-COMP,P16-002,compliance,nsf-51,4
+CLM-003-CAP,P16-003,capacity,750 ml,0
+CLM-003-CARE,P16-003,care,hand-wash,1
+CLM-003-PERF,P16-003,performance,24h,2
+CLM-003-COMP,P16-003,compliance,pending-cert,4
+CLM-004-CAP,P16-004,capacity,1000 ml,0
+CLM-004-CARE,P16-004,care,dishwasher-safe,1
+CLM-004-PERF,P16-004,performance,12h,2
+CLM-004-COMP,P16-004,compliance,pending-cert,4
+CLM-005-CAP,P16-005,capacity,1500 ml,0
+CLM-005-CARE,P16-005,care,dishwasher-safe,1
+CLM-005-PERF,P16-005,performance,24h,2
+CLM-005-COMP,P16-005,compliance,pending-cert,4
+CLM-006-CAP,P16-006,capacity,2000 ml,0
+CLM-006-CARE,P16-006,care,hand-wash,1
+CLM-006-PERF,P16-006,performance,12h,2
+CLM-006-COMP,P16-006,compliance,pending-cert,4
+CLM-007-CAP,P16-007,capacity,350 ml,0
+CLM-007-CARE,P16-007,care,dishwasher-safe,1
+CLM-007-PERF,P16-007,performance,24h,2
+CLM-007-COMP,P16-007,compliance,pending-cert,4
+CLM-008-CAP,P16-008,capacity,500 ml,0
+CLM-008-CARE,P16-008,care,dishwasher-safe,1
+CLM-008-PERF,P16-008,performance,12h,2
+CLM-008-COMP,P16-008,compliance,nsf-51,4
+CLM-009-CAP,P16-009,capacity,750 ml,0
+CLM-009-CARE,P16-009,care,hand-wash,1
+CLM-009-PERF,P16-009,performance,24h,2
+CLM-009-COMP,P16-009,compliance,pending-cert,4
+CLM-010-CAP,P16-010,capacity,1000 ml,0
+CLM-010-CARE,P16-010,care,dishwasher-safe,1
+CLM-010-PERF,P16-010,performance,12h,2
+CLM-010-COMP,P16-010,compliance,pending-cert,4
+CLM-011-CAP,P16-011,capacity,1500 ml,0
+CLM-011-CARE,P16-011,care,dishwasher-safe,1
+CLM-011-PERF,P16-011,performance,24h,2
+CLM-011-COMP,P16-011,compliance,pending-cert,4
+CLM-012-CAP,P16-012,capacity,2000 ml,0
+CLM-012-CARE,P16-012,care,hand-wash,1
+CLM-012-PERF,P16-012,performance,12h,2
+CLM-012-COMP,P16-012,compliance,pending-cert,4
+CLM-013-CAP,P16-013,capacity,350 ml,0
+CLM-013-CARE,P16-013,care,dishwasher-safe,1
+CLM-013-PERF,P16-013,performance,24h,2
+CLM-013-COMP,P16-013,compliance,pending-cert,4
+CLM-014-CAP,P16-014,capacity,500 ml,0
+CLM-014-CARE,P16-014,care,dishwasher-safe,1
+CLM-014-PERF,P16-014,performance,12h,2
+CLM-014-COMP,P16-014,compliance,nsf-51,4
+CLM-015-CAP,P16-015,capacity,750 ml,0
+CLM-015-CARE,P16-015,care,hand-wash,1
+CLM-015-PERF,P16-015,performance,24h,2
+CLM-015-COMP,P16-015,compliance,pending-cert,4
+CLM-016-CAP,P16-016,capacity,1000 ml,0
+CLM-016-CARE,P16-016,care,dishwasher-safe,1
+CLM-016-PERF,P16-016,performance,12h,2
+CLM-016-COMP,P16-016,compliance,pending-cert,4
+CLM-017-CAP,P16-017,capacity,1500 ml,0
+CLM-017-CARE,P16-017,care,dishwasher-safe,1
+CLM-017-PERF,P16-017,performance,24h,2
+CLM-017-COMP,P16-017,compliance,pending-cert,4
+CLM-018-CAP,P16-018,capacity,2000 ml,0
+CLM-018-CARE,P16-018,care,hand-wash,1
+CLM-018-PERF,P16-018,performance,12h,2
+CLM-018-COMP,P16-018,compliance,pending-cert,4
+CLM-019-CAP,P16-019,capacity,350 ml,0
+CLM-019-CARE,P16-019,care,dishwasher-safe,1
+CLM-019-PERF,P16-019,performance,24h,2
+CLM-019-COMP,P16-019,compliance,pending-cert,4
+CLM-020-CAP,P16-020,capacity,500 ml,0
+CLM-020-CARE,P16-020,care,dishwasher-safe,1
+CLM-020-PERF,P16-020,performance,12h,2
+CLM-020-COMP,P16-020,compliance,nsf-51,4
+CLM-021-CAP,P16-021,capacity,750 ml,0
+CLM-021-CARE,P16-021,care,hand-wash,1
+CLM-021-PERF,P16-021,performance,24h,2
+CLM-021-COMP,P16-021,compliance,pending-cert,4
+CLM-022-CAP,P16-022,capacity,1000 ml,0
+CLM-022-CARE,P16-022,care,dishwasher-safe,1
+CLM-022-PERF,P16-022,performance,12h,2
+CLM-022-COMP,P16-022,compliance,pending-cert,4
+CLM-023-CAP,P16-023,capacity,1500 ml,0
+CLM-023-CARE,P16-023,care,dishwasher-safe,1
+CLM-023-PERF,P16-023,performance,24h,2
+CLM-023-COMP,P16-023,compliance,pending-cert,4
+CLM-024-CAP,P16-024,capacity,2000 ml,0
+CLM-024-CARE,P16-024,care,hand-wash,1
+CLM-024-PERF,P16-024,performance,12h,2
+CLM-024-COMP,P16-024,compliance,pending-cert,4

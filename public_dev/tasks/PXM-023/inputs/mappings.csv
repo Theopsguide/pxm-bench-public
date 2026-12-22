@@ -1,0 +1,13 @@
+source_path,target_field,transform
+title_en,title_en,none
+material_code,material,vocab_map
+weight_kg,weight_g,kg_to_g_2dp
+desc_en_us,desc_en_us,none
+subtitle,subtitle,null_to_empty
+pack_qty,pack_qty,zero_to_str
+care_code,care_code,none
+origin,origin,none
+warranty_yr,warranty_yr,none
+color_en,color_en,none
+finish_en,finish_en,none
+parent_id,parent_id,none

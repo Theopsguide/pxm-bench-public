@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "results": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "approved_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "contradicted_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "held_restricted_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "normalized",
+              "hold"
+            ]
+          },
+          "unsupported_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "approved_tags",
+          "contradicted_tags",
+          "held_restricted_tags",
+          "sku",
+          "status",
+          "unsupported_tags"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "results",
+    "completion_status"
+  ],
+  "title": "PXM-007 Output",
+  "type": "object"
+}

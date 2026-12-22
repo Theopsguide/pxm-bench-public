@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/fr_ca_localization_guide.md` for structured action vocabularies, `fr-CA` terminology and decimal formatting, partial-fact revisions, missing-glossary holds, wrong-market rejections, and live `PIM.pim` versioning.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]`, wrong-market memory bundles, and `draft` glossary proposals. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

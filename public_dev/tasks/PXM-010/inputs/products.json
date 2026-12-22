@@ -1,0 +1,388 @@
+{
+  "products": [
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "outdoor_pro",
+      "margin_tier": "A",
+      "powered": true,
+      "priority_weight": 60,
+      "sku": "P10-F01",
+      "watt": 95
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "outdoor_pro",
+      "margin_tier": "A",
+      "powered": true,
+      "priority_weight": 49,
+      "sku": "P10-F02",
+      "watt": 55
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "indoor_led",
+      "margin_tier": "A",
+      "powered": true,
+      "priority_weight": 47,
+      "sku": "P10-F03",
+      "watt": 55
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "indoor_led",
+      "margin_tier": "A",
+      "powered": true,
+      "priority_weight": 45,
+      "sku": "P10-F04",
+      "watt": 50
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "outdoor_pro",
+      "margin_tier": "B",
+      "powered": true,
+      "priority_weight": 29,
+      "sku": "P10-F05",
+      "watt": 22
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "indoor_led",
+      "margin_tier": "B",
+      "powered": true,
+      "priority_weight": 31,
+      "sku": "P10-F06",
+      "watt": 24
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "outdoor_pro",
+      "margin_tier": "B",
+      "powered": true,
+      "priority_weight": 40,
+      "sku": "P10-F07",
+      "watt": 65
+    },
+    {
+      "ip_rated": true,
+      "kind": "bundle_candidate",
+      "leaf_hint": "indoor_led",
+      "margin_tier": "B",
+      "powered": true,
+      "priority_weight": 38,
+      "sku": "P10-F08",
+      "watt": 60
+    },
+    {
+      "components": [
+        "P10-SUB-A",
+        "COMP-LED-01"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-KIT-01"
+    },
+    {
+      "components": [
+        "P10-SUB-A",
+        "COMP-SEAL-0"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-KIT-02"
+    },
+    {
+      "components": [
+        "COMP-BAT-12",
+        "COMP-SEAL-0"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-KIT-03"
+    },
+    {
+      "components": [
+        "COMP-BAT-12",
+        "COMP-HV-48"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-KIT-04"
+    },
+    {
+      "components": [
+        "COMP-SNS-U",
+        "COMP-LED-01"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-KIT-05"
+    },
+    {
+      "components": [
+        "COMP-DRV-09",
+        "COMP-LED-01"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-MOD-A"
+    },
+    {
+      "components": [
+        "P10-MOD-A",
+        "COMP-LED-01"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-SUB-A"
+    },
+    {
+      "components": [
+        "COMP-LED-02",
+        "COMP-SEAL-0"
+      ],
+      "kind": "nested_bundle",
+      "sku": "P10-SUB-B"
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-01",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-02",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-03",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-04",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-05",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-06",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-07",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-08",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-09",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-10",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-11",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-12",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-13",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-14",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-15",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-16",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-17",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-18",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-19",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-20",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-21",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-22",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-23",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-24",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-25",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-26",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-27",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-28",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-29",
+      "watt": 0
+    },
+    {
+      "ip_rated": true,
+      "kind": "standalone",
+      "leaf_hint": "accessories",
+      "powered": false,
+      "sku": "P10-STD-30",
+      "watt": 0
+    }
+  ]
+}

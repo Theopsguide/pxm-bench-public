@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-029 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "decisions",
+    "completion_status"
+  ],
+  "properties": {
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "request_id",
+          "product_sku",
+          "accessory_sku",
+          "allowed",
+          "reasons"
+        ],
+        "properties": {
+          "request_id": {
+            "type": "string"
+          },
+          "product_sku": {
+            "type": "string"
+          },
+          "accessory_sku": {
+            "type": "string"
+          },
+          "allowed": {
+            "type": "boolean"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "connector",
+                "direction_unauthorized",
+                "excluded",
+                "family",
+                "lifecycle",
+                "unverified_supersession",
+                "voltage_range",
+                "voltage_unknown"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

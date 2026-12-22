@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-021 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "issues",
+    "ready_families",
+    "family_statuses",
+    "completion_status"
+  ],
+  "properties": {
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "family_id",
+          "color",
+          "size",
+          "finish",
+          "issue",
+          "sku_list",
+          "survivor_sku"
+        ],
+        "properties": {
+          "family_id": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "size": {
+            "type": "string"
+          },
+          "finish": {
+            "type": "string"
+          },
+          "issue": {
+            "type": "string",
+            "enum": [
+              "disallowed",
+              "duplicate",
+              "missing"
+            ]
+          },
+          "sku_list": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "survivor_sku": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "ready_families": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "family_statuses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "family_id",
+          "status"
+        ],
+        "properties": {
+          "family_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ready",
+              "needs_repair"
+            ]
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

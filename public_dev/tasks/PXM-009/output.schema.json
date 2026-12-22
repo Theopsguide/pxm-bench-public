@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "block_reason": {
+      "enum": [
+        "cycle",
+        "hazard_class_lock",
+        "none"
+      ]
+    },
+    "blocked_nodes": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "resolved_sample": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "hazard_class": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "recyclable_pct": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "tagline": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "warranty_months": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "waterproof": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "color",
+          "hazard_class",
+          "recyclable_pct",
+          "tagline",
+          "warranty_months",
+          "waterproof"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "block_reason",
+    "blocked_nodes",
+    "completion_status",
+    "resolved_sample"
+  ],
+  "title": "PXM-009 Output",
+  "type": "object"
+}

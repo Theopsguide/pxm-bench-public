@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "bundle_classifications": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "ip_rated": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "leaf": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "powered": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "sku": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "assigned",
+              "hold_insufficient_evidence",
+              "hold_overlapping_leaves"
+            ]
+          },
+          "watt": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "ip_rated",
+          "leaf",
+          "powered",
+          "sku",
+          "status",
+          "watt"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "featured_allocations": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "featured": {
+            "type": "boolean"
+          },
+          "leaf": {
+            "type": "string"
+          },
+          "priority_weight": {
+            "type": "integer"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "watt": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "featured",
+          "leaf",
+          "priority_weight",
+          "sku",
+          "watt"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "bundle_classifications",
+    "featured_allocations",
+    "completion_status"
+  ],
+  "title": "PXM-010 Output",
+  "type": "object"
+}

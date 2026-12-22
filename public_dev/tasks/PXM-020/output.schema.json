@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-020 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "included_ids",
+    "blocked",
+    "completion_status"
+  ],
+  "properties": {
+    "included_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocked": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "reasons"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "currency_mismatch",
+                "erp_out_of_stock",
+                "map_floor_violation",
+                "promo_budget_exceeded",
+                "promo_conflict"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

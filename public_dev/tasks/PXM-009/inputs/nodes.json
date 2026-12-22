@@ -1,0 +1,857 @@
+{
+  "nodes": [
+    {
+      "attrs": {
+        "color": "slate",
+        "hazard_class": "none",
+        "recyclable_pct": 80,
+        "tagline": "Core",
+        "warranty_months": 12,
+        "waterproof": false
+      },
+      "consumable_exemption": false,
+      "id": "P09-ROOT",
+      "locked": false,
+      "parent": null,
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 0
+    },
+    {
+      "attrs": {
+        "recyclable_pct": 85,
+        "warranty_months": 24,
+        "waterproof": true
+      },
+      "consumable_exemption": false,
+      "id": "P09-LINE-1",
+      "locked": false,
+      "parent": "P09-ROOT",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 1
+    },
+    {
+      "attrs": {
+        "recyclable_pct": 90,
+        "warranty_months": 18,
+        "waterproof": false
+      },
+      "consumable_exemption": false,
+      "id": "P09-LINE-2",
+      "locked": false,
+      "parent": "P09-ROOT",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 1
+    },
+    {
+      "attrs": {
+        "color": "navy",
+        "tagline": "~clear"
+      },
+      "consumable_exemption": false,
+      "id": "P09-FAM-1",
+      "locked": false,
+      "parent": "P09-LINE-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "color": "sage",
+        "hazard_class": "none",
+        "warranty_months": 12
+      },
+      "consumable_exemption": false,
+      "id": "P09-FAM-2",
+      "locked": false,
+      "parent": "P09-LINE-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "color": "cobalt",
+        "warranty_months": 36
+      },
+      "consumable_exemption": false,
+      "id": "P09-FAM-3",
+      "locked": false,
+      "parent": "P09-LINE-2",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "color": "olive",
+        "warranty_months": 24
+      },
+      "consumable_exemption": false,
+      "id": "P09-FAM-4",
+      "locked": true,
+      "parent": "P09-LINE-2",
+      "region": "GLOBAL",
+      "subtree_lock": true,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "color": "teal",
+        "warranty_months": 30
+      },
+      "consumable_exemption": false,
+      "id": "P09-FAM-5",
+      "locked": false,
+      "parent": "P09-LINE-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "color": "crimson",
+        "warranty_months": 24
+      },
+      "consumable_exemption": false,
+      "id": "P09-CYC-A",
+      "locked": false,
+      "parent": "P09-LINE-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 2
+    },
+    {
+      "attrs": {
+        "warranty_months": 0,
+        "waterproof": "@inherit"
+      },
+      "consumable_exemption": false,
+      "id": "P09-BASE-01",
+      "locked": false,
+      "parent": "P09-FAM-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {
+        "tagline": "Field Ready"
+      },
+      "consumable_exemption": false,
+      "id": "P09-BASE-02",
+      "locked": false,
+      "parent": "P09-FAM-2",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {
+        "waterproof": true
+      },
+      "consumable_exemption": false,
+      "id": "P09-BASE-03",
+      "locked": false,
+      "parent": "P09-FAM-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {
+        "hazard_class": "none"
+      },
+      "consumable_exemption": false,
+      "id": "P09-BASE-04",
+      "locked": false,
+      "parent": "P09-FAM-5",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {
+        "color": "sand"
+      },
+      "consumable_exemption": false,
+      "id": "P09-BASE-05",
+      "locked": false,
+      "parent": "P09-FAM-4",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-BASE-06",
+      "locked": false,
+      "parent": "P09-FAM-3",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-BASE-07",
+      "locked": false,
+      "parent": "P09-FAM-5",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-BASE-08",
+      "locked": false,
+      "parent": "P09-FAM-1",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-BASE-09",
+      "locked": false,
+      "parent": "P09-FAM-3",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-CYC-B",
+      "locked": false,
+      "parent": "P09-CYC-A",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-CYC-C",
+      "locked": false,
+      "parent": "P09-CYC-B",
+      "region": "GLOBAL",
+      "subtree_lock": false,
+      "tier": 3
+    },
+    {
+      "attrs": {
+        "color": "blue"
+      },
+      "consumable_exemption": false,
+      "id": "P09-VAR-01",
+      "locked": true,
+      "parent": "P09-BASE-01",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-02",
+      "locked": false,
+      "parent": "P09-BASE-01",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {
+        "tagline": "Maple Edition"
+      },
+      "consumable_exemption": false,
+      "id": "P09-VAR-03",
+      "locked": false,
+      "parent": "P09-BASE-01",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-04",
+      "locked": false,
+      "parent": "P09-BASE-02",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-05",
+      "locked": false,
+      "parent": "P09-BASE-02",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-06",
+      "locked": false,
+      "parent": "P09-BASE-03",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-07",
+      "locked": false,
+      "parent": "P09-BASE-03",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-08",
+      "locked": false,
+      "parent": "P09-BASE-03",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-09",
+      "locked": false,
+      "parent": "P09-BASE-04",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-10",
+      "locked": false,
+      "parent": "P09-BASE-04",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-11",
+      "locked": false,
+      "parent": "P09-BASE-05",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": true,
+      "id": "P09-VAR-12",
+      "locked": false,
+      "parent": "P09-BASE-05",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-13",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-14",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-15",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-16",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-17",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-18",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-19",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-20",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-21",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-22",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-23",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-24",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-25",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-26",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-27",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-28",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-29",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-30",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-31",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-32",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-33",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-34",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-35",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-36",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-37",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-38",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-39",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-40",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-41",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-42",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-43",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-44",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-45",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-46",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-47",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-48",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-49",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-50",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-51",
+      "locked": false,
+      "parent": "P09-BASE-08",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-52",
+      "locked": false,
+      "parent": "P09-BASE-09",
+      "region": "CA",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-53",
+      "locked": false,
+      "parent": "P09-BASE-06",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-54",
+      "locked": false,
+      "parent": "P09-BASE-07",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-55",
+      "locked": false,
+      "parent": "P09-CYC-C",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-56",
+      "locked": false,
+      "parent": "P09-CYC-C",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-57",
+      "locked": false,
+      "parent": "P09-CYC-C",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {
+        "hazard_class": "class_9_locked"
+      },
+      "consumable_exemption": false,
+      "id": "P09-VAR-58",
+      "locked": true,
+      "parent": "P09-CYC-C",
+      "region": "EU",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {
+        "hazard_class": "class_9_locked"
+      },
+      "consumable_exemption": false,
+      "id": "P09-VAR-59",
+      "locked": true,
+      "parent": "P09-CYC-C",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    },
+    {
+      "attrs": {},
+      "consumable_exemption": false,
+      "id": "P09-VAR-60",
+      "locked": false,
+      "parent": "P09-LINE-2",
+      "region": "US",
+      "subtree_lock": false,
+      "tier": 4
+    }
+  ]
+}

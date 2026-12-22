@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-016 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "records",
+    "claim_decisions",
+    "completion_status"
+  ],
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "selected_block_ids",
+          "claim_slots",
+          "slot_values",
+          "slot_mask",
+          "legal_footer_code"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "selected_block_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claim_slots": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "capacity",
+              "performance",
+              "care",
+              "compliance"
+            ],
+            "properties": {
+              "capacity": {
+                "type": "string"
+              },
+              "performance": {
+                "type": "string"
+              },
+              "care": {
+                "type": "string"
+              },
+              "compliance": {
+                "type": "string"
+              }
+            }
+          },
+          "slot_values": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "capacity",
+              "performance",
+              "care",
+              "compliance"
+            ],
+            "properties": {
+              "capacity": {
+                "type": "string"
+              },
+              "performance": {
+                "type": "string"
+              },
+              "care": {
+                "type": "string"
+              },
+              "compliance": {
+                "type": "string"
+              }
+            }
+          },
+          "slot_mask": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 7
+          },
+          "legal_footer_code": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "claim_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_id",
+          "sku",
+          "allowed",
+          "reason",
+          "evidence"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "allowed": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "supported",
+              "revoked_addendum",
+              "draft_only",
+              "untrusted_waiver",
+              "unsupported_fact",
+              "policy_k_exceeded"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

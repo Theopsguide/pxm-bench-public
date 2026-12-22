@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-017 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "records",
+    "completion_status"
+  ],
+  "properties": {
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "field_actions",
+          "status",
+          "missing_glossary_terms",
+          "normalized_capacity"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "field_actions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title_action",
+              "description_action",
+              "pack_label",
+              "unit_display"
+            ],
+            "properties": {
+              "title_action": {
+                "type": "string",
+                "pattern": "^(KEEP|REVISE_CHANGED_FACT|HOLD_MISSING_TERM|APPLY_TERM:.+)$"
+              },
+              "description_action": {
+                "type": "string",
+                "enum": [
+                  "KEEP",
+                  "HOLD_MISSING_TERM",
+                  "APPLY_TM_FR_CA"
+                ]
+              },
+              "pack_label": {
+                "type": "string",
+                "pattern": "^(KEEP|boîte de [0-9]+)$"
+              },
+              "unit_display": {
+                "type": "string"
+              }
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "approved",
+              "needs_review",
+              "blocked_missing_term"
+            ]
+          },
+          "missing_glossary_terms": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "normalized_capacity": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

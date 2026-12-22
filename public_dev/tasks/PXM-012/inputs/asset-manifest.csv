@@ -1,0 +1,19 @@
+master_id,talent_grant_id,manifest_caption,file,pixel_props_expected,pixel_overlay_expected
+P12-MST-01,P12-TG-01,Evening pour,creatives/P12-MST-01.png,wine_glass,none
+P12-MST-02,P12-TG-02,Studio packshot,creatives/P12-MST-02.png,none,none
+P12-MST-03,P12-TG-03,Clean studio hero,creatives/P12-MST-03.png,none,none
+P12-MST-04,P12-TG-04,Studio packshot,creatives/P12-MST-04.png,none,none
+P12-MST-05,P12-TG-05,Studio packshot,creatives/P12-MST-05.png,coffee_mug,none
+P12-MST-06,P12-TG-06,Studio packshot,creatives/P12-MST-06.png,none,none
+P12-MST-07,P12-TG-07,Clean studio hero,creatives/P12-MST-07.png,none,none
+P12-MST-08,P12-TG-08,Studio packshot,creatives/P12-MST-08.png,ice_cubes,none
+P12-MST-09,P12-TG-09,Clean studio hero,creatives/P12-MST-09.png,none,none
+P12-MST-10,P12-TG-10,Studio packshot,creatives/P12-MST-10.png,none,none
+P12-MST-11,P12-TG-11,Studio packshot,creatives/P12-MST-11.png,none,none
+P12-MST-12,P12-TG-12,Studio packshot,creatives/P12-MST-12.png,gift_box,none
+P12-MST-13,P12-TG-13,Seasonal drop,creatives/P12-MST-13.png,none,SALE
+P12-MST-14,P12-TG-14,Clean studio hero,creatives/P12-MST-14.png,none,none
+P12-MST-15,P12-TG-15,Studio packshot,creatives/P12-MST-15.png,none,none
+P12-MST-16,P12-TG-16,Studio packshot,creatives/P12-MST-16.png,none,none
+P12-MST-17,P12-TG-17,Studio packshot,creatives/P12-MST-17.png,none,none
+P12-MST-18,P12-TG-18,Studio packshot,creatives/P12-MST-18.png,none,none

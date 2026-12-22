@@ -1,0 +1,13 @@
+{
+  "max_optional_claims_k": 2,
+  "slot_bits": {
+    "care": 1,
+    "performance": 2,
+    "compliance": 4
+  },
+  "priority_order": [
+    "compliance",
+    "performance",
+    "care"
+  ]
+}

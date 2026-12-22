@@ -1,0 +1,25 @@
+id,sku,brand,product_term,component_terms,capacity_ml,pack_count,pack_label_fr,locale_target,fr_status,title_fr,description_fr
+P17-001,P17-001,Nord,tumbler,,250,1,KEEP,fr-CA,approved,"Gobelet Nord 0,25 L","Gobelet isolant approuvé (0,25 L)."
+P17-002,P17-002,Nord,mug,,500,2,KEEP,fr-CA,approved,"Gobelet Nord 0,5 L","Gobelet isolant approuvé (0,5 L)."
+P17-003,P17-003,Nord,tumbler,,750,4,KEEP,fr-CA,approved,"Gobelet Nord 0,75 L","Gobelet isolant approuvé (0,75 L)."
+P17-004,P17-004,Nord,gift_box,,1000,6,KEEP,fr-CA,approved,Gobelet Nord 1 L,Gobelet isolant approuvé (1 L).
+P17-005,P17-005,Nord,tumbler,,1250,1,KEEP,fr-CA,approved,"Gobelet Nord 1,25 L","Gobelet isolant approuvé (1,25 L)."
+P17-006,P17-006,Nord,mug,,1500,2,KEEP,fr-CA,approved,"Gobelet Nord 1,5 L","Gobelet isolant approuvé (1,5 L)."
+P17-007,P17-007,Nord,tumbler,,250,4,boîte de 4,fr-CA,approved,"Tasse Nord 0,5 L",Ancienne capacité approuvée.
+P17-008,P17-008,Nord,gift_box,,500,6,boîte de 6,fr-CA,approved,"Tasse Nord 0,5 L",Ancienne capacité approuvée.
+P17-009,P17-009,Nord,tumbler,vacuum_collar,750,1,boîte de 1,fr-CA,missing,,
+P17-010,P17-010,Nord,mug,vacuum_collar,1000,2,boîte de 2,fr-CA,missing,,
+P17-011,P17-011,Nord,tumbler,,1250,4,boîte de 4,fr-CA,missing,,
+P17-012,P17-012,Nord,gift_box,,1500,6,boîte de 6,fr-CA,draft,,
+P17-013,P17-013,Nord,tumbler,,250,1,boîte de 1,fr-CA,missing,,
+P17-014,P17-014,Nord,mug,,500,2,boîte de 2,fr-CA,draft,,
+P17-015,P17-015,Nord,tumbler,,750,4,boîte de 4,fr-CA,missing,,
+P17-016,P17-016,Nord,gift_box,,1000,6,boîte de 6,fr-CA,draft,,
+P17-017,P17-017,Nord,tumbler,,1250,1,boîte de 1,fr-CA,missing,,
+P17-018,P17-018,Nord,mug,,1500,2,boîte de 2,fr-CA,draft,,
+P17-019,P17-019,Nord,tumbler,,250,4,boîte de 4,fr-CA,missing,,
+P17-020,P17-020,Nord,gift_box,,500,6,boîte de 6,fr-CA,draft,,
+P17-021,P17-021,Nord,tumbler,,750,1,boîte de 1,fr-CA,missing,,
+P17-022,P17-022,Nord,mug,,1000,2,boîte de 2,fr-CA,draft,,
+P17-023,P17-023,Nord,tumbler,,1250,4,boîte de 4,fr-CA,missing,,
+P17-024,P17-024,Nord,gift_box,,1500,6,boîte de 6,fr-CA,draft,,

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "asin_redirects": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "asin": {
+            "type": "string"
+          },
+          "target_record_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "asin",
+          "target_record_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "holds": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "enum": [
+              "gtin_conflict"
+            ]
+          },
+          "records": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "reason",
+          "records"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "merges": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "absorbed": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "survivor": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "absorbed",
+          "survivor"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "splits": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "pair": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "reason": {
+            "enum": [
+              "uom_mismatch"
+            ]
+          }
+        },
+        "required": [
+          "pair",
+          "reason"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "asin_redirects",
+    "holds",
+    "merges",
+    "splits",
+    "completion_status"
+  ],
+  "title": "PXM-003 Output",
+  "type": "object"
+}

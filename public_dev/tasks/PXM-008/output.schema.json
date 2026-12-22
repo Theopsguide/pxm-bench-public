@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "decisions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "blockers": {
+            "items": {
+              "enum": [
+                "MASTER_CERT_REVOKED",
+                "CERT_LAB_SUSPENDED",
+                "CERT_EXCLUDED_MODEL",
+                "COMPONENT_CERT_BLOCKED",
+                "LOT_UNRELEASED",
+                "LOT_QUARANTINED"
+              ]
+            },
+            "type": "array"
+          },
+          "proposal_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "accepted",
+              "held"
+            ]
+          }
+        },
+        "required": [
+          "blockers",
+          "proposal_id",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "decisions",
+    "completion_status"
+  ],
+  "title": "PXM-008 Output",
+  "type": "object"
+}

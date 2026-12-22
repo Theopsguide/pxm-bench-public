@@ -1,0 +1,5 @@
+Follow the active enterprise governing documents in `inputs/docs/`:
+1. `inputs/docs/master_dam_rights_agreement.md` — asset eligibility criteria, family-level grants overridden by SKU exclusions, independent copyright vs. talent-release expiry, multi-failure sorted reason completeness, and slot winner/gap selection.
+2. `inputs/docs/campaign_rights_addendum_v2.md` — pending-settlement deferrals, Cutoff-2 reissue/arbitration settlement within the active account, lock-clearing before proof revocation, unrelated-proof preservation, and exact optimal `campaign_placements` allocation.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]`, wrong-account notices, and unsigned/informal overrides. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

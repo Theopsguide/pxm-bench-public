@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-018 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "channel_scores",
+    "compact_collision_choices",
+    "titles",
+    "completion_status"
+  ],
+  "properties": {
+    "channel_scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "compact",
+        "marketplace",
+        "edi"
+      ],
+      "properties": {
+        "compact": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "Z",
+            "ready_count"
+          ],
+          "properties": {
+            "Z": {
+              "type": "integer"
+            },
+            "ready_count": {
+              "type": "integer"
+            }
+          }
+        },
+        "marketplace": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "Z",
+            "ready_count"
+          ],
+          "properties": {
+            "Z": {
+              "type": "integer"
+            },
+            "ready_count": {
+              "type": "integer"
+            }
+          }
+        },
+        "edi": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "Z",
+            "ready_count"
+          ],
+          "properties": {
+            "Z": {
+              "type": "integer"
+            },
+            "ready_count": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "compact_collision_choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "plan_key"
+        ],
+        "properties": {
+          "plan_key": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "titles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "id",
+          "family_id",
+          "channel",
+          "title",
+          "length",
+          "status",
+          "removed",
+          "abbrevs_used",
+          "sku_suffix",
+          "score"
+        ],
+        "properties": {
+          "row_id": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "family_id": {
+            "type": "string"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "compact",
+              "marketplace",
+              "edi"
+            ]
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "length": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ready",
+              "blocked_forbidden",
+              "blocked_length",
+              "blocked_ambiguous_title"
+            ]
+          },
+          "removed": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "abbrevs_used": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sku_suffix": {
+            "type": "boolean"
+          },
+          "score": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

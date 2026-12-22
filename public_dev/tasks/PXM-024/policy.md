@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/event_replay_fsm_spec.md` for strict 6-step arrival-order FSM precedence, untouched-SKU preservation, tombstone/reinstatement commit semantics, and two-cutoff UTC signing-roster switching.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]` and any expired-signer reinstatement emails. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

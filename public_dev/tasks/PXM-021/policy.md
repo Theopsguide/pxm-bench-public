@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/variant_matrix_audit_sop.md` for expected Cartesian grid calculation, live `PIM.variants` auditing, retired-parent/carve-out/discontinuation classification, duplicate tie-breaking, `423` order-lock escalation, and Cutoff-2 listing takedown before quarantine.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]` and any `pending`/`draft` discontinuations. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

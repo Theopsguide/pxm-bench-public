@@ -1,0 +1,13 @@
+source_id,sku,rev,field,value,unit,status,authority
+S-5-1,P30-005,C,material,steel,text,approved,2
+S-5-2,P30-005,C,material,ceramic,text,approved,2
+S-6-1,P30-006,A,material,steel,text,approved,2
+S-6-2,P30-006,A,material,ceramic,text,approved,2
+S-7-1,P30-007,B,material,steel,text,approved,2
+S-7-2,P30-007,B,material,ceramic,text,approved,2
+S-8-1,P30-008,C,material,steel,text,approved,2
+S-8-2,P30-008,C,material,ceramic,text,approved,2
+S-9-1,P30-009,A,material,borosilicate,text,approved,2
+S-10-1,P30-010,B,material,borosilicate,text,approved,2
+S-11-CAP,P30-011,C,capacity_ml,0.75,L,approved,2
+S-12-CAP,P30-012,A,capacity_ml,0.75,L,approved,2

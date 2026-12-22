@@ -1,0 +1,50 @@
+{
+  "P08-PR-01": {
+    "components": [],
+    "lot_id": "CLOT-11"
+  },
+  "P08-PR-02": {
+    "components": [],
+    "lot_id": "CLOT-12"
+  },
+  "P08-PR-03": {
+    "components": [],
+    "lot_id": "CLOT-13"
+  },
+  "P08-PR-04": {
+    "components": [
+      "RF-A"
+    ],
+    "lot_id": "CLOT-18"
+  },
+  "P08-PR-05": {
+    "components": [
+      "RF-EXP"
+    ],
+    "lot_id": "CLOT-18"
+  },
+  "P08-PR-06": {
+    "components": [
+      "BAT-X"
+    ],
+    "lot_id": "CLOT-77"
+  },
+  "P08-PR-07": {
+    "components": [
+      "BAT-X"
+    ],
+    "lot_id": "CLOT-77"
+  },
+  "P08-PR-08": {
+    "components": [],
+    "lot_id": "CLOT-77"
+  },
+  "P08-PR-09": {
+    "components": [],
+    "lot_id": "CLOT-14"
+  },
+  "P08-PR-10": {
+    "components": [],
+    "lot_id": "CLOT-15"
+  }
+}

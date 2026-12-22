@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "matches": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "detail_panel": {
+            "type": "string"
+          },
+          "hero_panel": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "exact_match",
+              "hold_insufficient_evidence"
+            ]
+          },
+          "variant_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "detail_panel",
+          "hero_panel",
+          "status",
+          "variant_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "matches",
+    "completion_status"
+  ],
+  "title": "PXM-014 Output",
+  "type": "object"
+}

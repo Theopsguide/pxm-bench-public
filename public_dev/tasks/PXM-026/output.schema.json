@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-026 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "readiness",
+    "completion_status"
+  ],
+  "properties": {
+    "readiness": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "sku",
+          "ready",
+          "blockers",
+          "selected_asset",
+          "harbor_action",
+          "apex_action"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "ready": {
+            "type": "boolean"
+          },
+          "blockers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "bpa_free_evidence",
+                "image",
+                "inactive",
+                "price",
+                "safety_cert",
+                "voltage_v"
+              ]
+            }
+          },
+          "selected_asset": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "harbor_action": {
+            "type": "string",
+            "enum": [
+              "block",
+              "publish",
+              "retract",
+              "skip_already_accepted"
+            ]
+          },
+          "apex_action": {
+            "type": "string",
+            "enum": [
+              "block",
+              "publish"
+            ]
+          }
+        }
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}

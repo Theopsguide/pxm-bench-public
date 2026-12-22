@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/launch_handoff_sop.md` for untouched live SKU preservation, exact `(sku, rev)` enrichment, post-enrichment page reconciliation, shared-pool launch optimization, and Cutoff-2 stock confirmations, quarantines, revocations, and withdrawals.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]` and any `draft` errata. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

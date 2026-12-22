@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "completion_status": {
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    },
+    "placements": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "alt_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "panel_id": {
+            "type": "string"
+          },
+          "slot_id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "approved",
+              "rejected_legacy_claim",
+              "revoked_finish"
+            ]
+          }
+        },
+        "required": [
+          "alt_text",
+          "panel_id",
+          "slot_id",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "placements",
+    "completion_status"
+  ],
+  "title": "PXM-011 Output",
+  "type": "object"
+}

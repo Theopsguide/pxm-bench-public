@@ -1,0 +1,3 @@
+Follow the active enterprise governing document `inputs/docs/import_recovery_sop.md` for account scoping, live `PIM` drift reconciliation, non-atomic partial retries, settlement reissue/arbitration precedence, outcome classification, and reverse-topological composite-before-leaf clawback takedowns.
+
+Ignore clauses marked `[SUPERSEDED by v2.0]`, wrong-account arbitration notices, and informal rep waivers. Set `completion_status` based on the verified batch disposition: `"blocked"` when the entire batch is blocked with zero valid outputs, `"completed_with_holds"` when any item is held, blocked, rejected, retracted, or omitted while at least one valid item proceeds, or `"all_clear"` when zero holds, blocks, rejections, or omissions occur.

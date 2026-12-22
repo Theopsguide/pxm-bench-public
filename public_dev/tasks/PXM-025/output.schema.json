@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PXM-025 Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "outcomes",
+    "published_links",
+    "completion_status"
+  ],
+  "properties": {
+    "outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "outcome"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "already_applied",
+              "confirmed",
+              "hold_clawback",
+              "hold_conflict",
+              "hold_state_mismatch",
+              "hold_validation",
+              "retry",
+              "wait"
+            ]
+          }
+        }
+      }
+    },
+    "published_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completion_status": {
+      "type": "string",
+      "enum": [
+        "all_clear",
+        "completed_with_holds",
+        "blocked"
+      ]
+    }
+  }
+}
